@@ -1,0 +1,5 @@
+customtkinter==5.2.2
+requests==2.34.2
+python-whois==0.9.6
+validators
+python-dotenv==1.1.1
